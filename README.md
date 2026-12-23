@@ -19,7 +19,7 @@ I am a doctoral student interested in machine learning for scientific computing,
 
 ## Selected Research Project
 
-- **[GIFT](https://github.com/ArmstrongInCN/GIFT)** — Generator Identification by Field Tomography, a research project on data-driven flow prediction and physically interpretable dynamics.
+- **[GIFT](https://github.com/Qiyi-Dong/GIFT)** — Generator Identification by Field Tomography, a research project on data-driven flow prediction and physically interpretable dynamics.
 
 ## Contact
 
